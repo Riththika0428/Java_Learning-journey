@@ -14,8 +14,8 @@ public class StudentInfo {
     }
 
 }          
-// output : 
-// ===== Student Information =====
-// Name : Riththika
-// Age  : 22
-// GPA  : 3.92
+/* output : 
+ ===== Student Information =====
+ Name : Riththika
+ Age  : 22
+ GPA  : 3.92 */
